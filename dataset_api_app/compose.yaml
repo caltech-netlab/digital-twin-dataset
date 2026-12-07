@@ -2,7 +2,9 @@
 #   APP_ENV: Either "prod" or "dev", used to select the nginx.conf file.
 #   MAGNITUDES_DIR: Path to directory of magnitude data.
 #   PHASORS_DIR: Path to directory of phasor data.
-#   WAVEFORMS_DIR: Path to directory of waveform data.
+#   WAVEFORMS_DIR: Path to directory of waveform data (04/01/2025 onwards).
+#   WAVEFORMS_2024_10_DIR: Path to directory of pre-11/01/2024 waveform data.
+#   WAVEFORMS_2025_03_DIR: Path to directory of 11/01/2024-04/01/2025 waveform data.
 
 services:
   gunicorn:

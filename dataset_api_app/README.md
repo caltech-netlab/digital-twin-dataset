@@ -60,7 +60,10 @@ This directory defines the API app that runs on the server.
 12. Visit your domain in the browser. You should see a page called "Digital Twin Dataset
     API".
 
-Note: If re-starting, mount NAS and then start from step 10.
+Note: If re-starting, mount NAS and then start from step 10. After a host reboot, use
+`docker compose up -d --force-recreate` in step 11. Docker auto-starts the containers on
+boot, before the NAS is mounted, so they must be recreated to pick up the mounted data
+directories.
 
 ## Users Database
 
