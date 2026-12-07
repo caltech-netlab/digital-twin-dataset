@@ -1,6 +1,6 @@
 ---
 name: dataset_api_app:restart-server
-description: Restart the Dataset API production server after a host reboot - remounts the NAS data drives and brings the Docker containers back up. Use when the server host has rebooted, the NAS mounts are missing, or `docker ps` shows the containers are down.
+description: Restart the Dataset API production server after a host reboot - remounts the NAS data drives and recreates the Docker containers so they see the mounts. Use when the server host has rebooted, the NAS mounts are missing, or `docker ps` shows the containers are down.
 ---
 
 # Restart Dataset API server after reboot
@@ -49,8 +49,16 @@ If it shows `active`/`enabled`, stop and disable it: `sudo systemctl stop nginx 
 docker ps                    # confirm the Docker daemon is running
 cd dataset_api_app
 docker compose build
-docker compose up -d
+docker compose up -d --force-recreate
 ```
+
+`--force-recreate` is required after a reboot. Both containers have
+`restart: unless-stopped`, so Docker starts them on boot before the NAS is
+mounted. Docker then creates empty stub directories at the missing data paths
+under `/mnt/dt_nas*` and binds gunicorn to those. If the image is unchanged,
+plain `docker compose up -d` leaves that container running, and it serves no
+data even though `docker ps` shows it as up. The stub directories are harmless
+once the NFS shares are mounted over them.
 
 Other useful commands:
 
@@ -70,8 +78,13 @@ ever removed again.
 ```bash
 curl -sk -o /dev/null -w "HTTP %{http_code}\n" http://localhost/
 curl -sk -o /dev/null -w "HTTPS %{http_code}\n" https://localhost/
+for d in magnitudes phasors waveforms waveforms_2024_10 waveforms_2025_03; do
+  echo "$d: $(docker exec gunicorn ls /data/$d | wc -l) entries"
+done
 ```
 
-Expect `HTTP 301` (redirect to HTTPS) and `HTTPS 200`. Also visit the
+Expect `HTTP 301` (redirect to HTTPS), `HTTPS 200`, and a non-zero entry
+count for every data directory (zero means gunicorn is bound to an empty stub
+directory; see step 3). Also visit the
 configured domain in a browser — you should see a page titled "Digital Twin
 Dataset API".
