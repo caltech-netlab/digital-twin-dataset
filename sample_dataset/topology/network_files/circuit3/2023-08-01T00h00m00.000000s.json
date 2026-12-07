@@ -3621,7 +3621,7 @@
             "tbus": [
                 {
                     "name": "bus_1056",
-                    "status": "NC",
+                    "status": "file:sw_282-tbus_status.csv",
                     "nominal_status": "NC"
                 }
             ],
@@ -3675,7 +3675,7 @@
             "tbus": [
                 {
                     "name": "bus_1059",
-                    "status": "NC",
+                    "status": "file:sw_285-tbus_status.csv",
                     "nominal_status": "NC"
                 }
             ],
@@ -4242,7 +4242,7 @@
             "tbus": [
                 {
                     "name": "bus_1040",
-                    "status": "NC",
+                    "status": "file:cb_122-tbus_status.csv",
                     "nominal_status": "NC"
                 }
             ],
@@ -4314,7 +4314,7 @@
             "tbus": [
                 {
                     "name": "bus_1045",
-                    "status": "NC",
+                    "status": "file:cb_126-tbus_status.csv",
                     "nominal_status": "NC"
                 }
             ],
@@ -4423,7 +4423,7 @@
             "tbus": [
                 {
                     "name": "bus_1051",
-                    "status": "NC",
+                    "status": "file:cb_132-tbus_status.csv",
                     "nominal_status": "NC"
                 }
             ],
@@ -4441,7 +4441,7 @@
             "tbus": [
                 {
                     "name": "bus_1047",
-                    "status": "NC",
+                    "status": "file:cb_133-tbus_status.csv",
                     "nominal_status": "NC"
                 }
             ],
