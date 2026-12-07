@@ -8014,21 +8014,21 @@
                 },
                 {
                     "name": "L1",
-                    "element": "bus_1083.ag",
+                    "element": "bus_1082.ag",
                     "unit": "V",
                     "value": "L1",
                     "data_file": "egauge_9-L1"
                 },
                 {
                     "name": "L2",
-                    "element": "bus_1083.bg",
+                    "element": "bus_1082.bg",
                     "unit": "V",
                     "value": "L2",
                     "data_file": "egauge_9-L2"
                 },
                 {
                     "name": "L3",
-                    "element": "bus_1083.cg",
+                    "element": "bus_1082.cg",
                     "unit": "V",
                     "value": "L3",
                     "data_file": "egauge_9-L3"
@@ -8140,21 +8140,21 @@
                 },
                 {
                     "name": "L1",
-                    "element": "bus_1070.ag",
+                    "element": "bus_1069.ag",
                     "unit": "V",
                     "value": "L1",
                     "data_file": "egauge_11-L1"
                 },
                 {
                     "name": "L2",
-                    "element": "bus_1070.bg",
+                    "element": "bus_1069.bg",
                     "unit": "V",
                     "value": "L2",
                     "data_file": "egauge_11-L2"
                 },
                 {
                     "name": "L3",
-                    "element": "bus_1070.cg",
+                    "element": "bus_1069.cg",
                     "unit": "V",
                     "value": "L3",
                     "data_file": "egauge_11-L3"
@@ -8266,21 +8266,21 @@
                 },
                 {
                     "name": "L3",
-                    "element": "bus_1098.ag",
+                    "element": "bus_1097.ag",
                     "unit": "V",
                     "value": "L3",
                     "data_file": "egauge_13-L3"
                 },
                 {
                     "name": "L2",
-                    "element": "bus_1098.bg",
+                    "element": "bus_1097.bg",
                     "unit": "V",
                     "value": "L2",
                     "data_file": "egauge_13-L2"
                 },
                 {
                     "name": "L1",
-                    "element": "bus_1098.cg",
+                    "element": "bus_1097.cg",
                     "unit": "V",
                     "value": "L1",
                     "data_file": "egauge_13-L1"
