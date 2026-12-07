@@ -24,7 +24,9 @@ For best quality data (most coverage), use data between September 2024 and Septe
 In the following, we explain the 3 types of time-series data as well as circuit topology data in [`sample_dataset`](sample_dataset) folder:
 
 ### Magnitude
-`magnitude` includes the root mean squared current and voltage magnitudes. These data do not contain phase angle information. The data is available at 1-second intervals.
+`magnitude` includes the root mean squared current and voltage magnitudes, as well as real power for power registers (e.g. `egauge_24-Mains_Power`). These data do not contain phase angle information. The data is available at 1-second intervals.
+
+> Units: voltage is in V, current is in A, and power is in **kW**, as given by each register's `unit` field in the network files. 
 
 ### Synchro-phasor
 `phasor` includes synchro-phasor measurements, which are presented as complex numbers. The data is available at 10-second intervals.

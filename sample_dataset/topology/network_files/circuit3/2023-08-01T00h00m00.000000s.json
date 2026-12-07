@@ -7614,7 +7614,7 @@
                 {
                     "name": "Mains_Power",
                     "element": "cb_143",
-                    "unit": "W",
+                    "unit": "kW",
                     "value": "S1*L1+S2*L2+S3*L3",
                     "data_file": "egauge_3-Mains_Power"
                 },
@@ -7685,7 +7685,7 @@
                 {
                     "name": "Mains_Power",
                     "element": "cb_145",
-                    "unit": "W",
+                    "unit": "kW",
                     "value": "S1*L1+S2*L2+S3*L3",
                     "data_file": "egauge_4-Mains_Power"
                 },
@@ -7756,27 +7756,27 @@
                 {
                     "name": "Mains_Power",
                     "element": "cb_149",
-                    "unit": "W",
+                    "unit": "kW",
                     "value": "S1*L1+S2*L2+S3*L3",
                     "data_file": "egauge_5-Mains_Power"
                 },
                 {
                     "name": "L1",
-                    "element": "bus_1134.ag",
+                    "element": "bus_1133.ag",
                     "unit": "V",
                     "value": "L1",
                     "data_file": "egauge_5-L1"
                 },
                 {
                     "name": "L2",
-                    "element": "bus_1134.bg",
+                    "element": "bus_1133.bg",
                     "unit": "V",
                     "value": "L2",
                     "data_file": "egauge_5-L2"
                 },
                 {
                     "name": "L3",
-                    "element": "bus_1134.cg",
+                    "element": "bus_1133.cg",
                     "unit": "V",
                     "value": "L3",
                     "data_file": "egauge_5-L3"
@@ -7819,27 +7819,27 @@
                 {
                     "name": "Mains_Power",
                     "element": "cb_151",
-                    "unit": "W",
+                    "unit": "kW",
                     "value": "S1*L1+S2*L2+S3*L3",
                     "data_file": "egauge_6-Mains_Power"
                 },
                 {
                     "name": "L1",
-                    "element": "bus_1140.ag",
+                    "element": "bus_1139.ag",
                     "unit": "V",
                     "value": "L1",
                     "data_file": "egauge_6-L1"
                 },
                 {
                     "name": "L2",
-                    "element": "bus_1140.bg",
+                    "element": "bus_1139.bg",
                     "unit": "V",
                     "value": "L2",
                     "data_file": "egauge_6-L2"
                 },
                 {
                     "name": "L3",
-                    "element": "bus_1140.cg",
+                    "element": "bus_1139.cg",
                     "unit": "V",
                     "value": "L3",
                     "data_file": "egauge_6-L3"
@@ -7882,27 +7882,27 @@
                 {
                     "name": "Mains_Power",
                     "element": "cb_146",
-                    "unit": "W",
+                    "unit": "kW",
                     "value": "S1*L1+S2*L2+S3*L3",
                     "data_file": "egauge_7-Mains_Power"
                 },
                 {
                     "name": "L1",
-                    "element": "bus_1119.ag",
+                    "element": "bus_1118.ag",
                     "unit": "V",
                     "value": "L1",
                     "data_file": "egauge_7-L1"
                 },
                 {
                     "name": "L2",
-                    "element": "bus_1119.bg",
+                    "element": "bus_1118.bg",
                     "unit": "V",
                     "value": "L2",
                     "data_file": "egauge_7-L2"
                 },
                 {
                     "name": "L3",
-                    "element": "bus_1119.cg",
+                    "element": "bus_1118.cg",
                     "unit": "V",
                     "value": "L3",
                     "data_file": "egauge_7-L3"
@@ -7945,27 +7945,27 @@
                 {
                     "name": "Mains_Power",
                     "element": "cb_148",
-                    "unit": "W",
+                    "unit": "kW",
                     "value": "S1*L1+S2*L2+S3*L3",
                     "data_file": "egauge_8-Mains_Power"
                 },
                 {
                     "name": "L1",
-                    "element": "bus_1125.ag",
+                    "element": "bus_1124.ag",
                     "unit": "V",
                     "value": "L1",
                     "data_file": "egauge_8-L1"
                 },
                 {
                     "name": "L2",
-                    "element": "bus_1125.bg",
+                    "element": "bus_1124.bg",
                     "unit": "V",
                     "value": "L2",
                     "data_file": "egauge_8-L2"
                 },
                 {
                     "name": "L3",
-                    "element": "bus_1125.cg",
+                    "element": "bus_1124.cg",
                     "unit": "V",
                     "value": "L3",
                     "data_file": "egauge_8-L3"
@@ -8008,7 +8008,7 @@
                 {
                     "name": "Mains_Power",
                     "element": "cb_137",
-                    "unit": "W",
+                    "unit": "kW",
                     "value": "S1*L1+S2*L2+S3*L3",
                     "data_file": "egauge_9-Mains_Power"
                 },
@@ -8071,7 +8071,7 @@
                 {
                     "name": "Mains_Power",
                     "element": "cb_139",
-                    "unit": "W",
+                    "unit": "kW",
                     "value": "S1*L1+S2*L2+S3*L3",
                     "data_file": "egauge_10-Mains_Power"
                 },
@@ -8134,7 +8134,7 @@
                 {
                     "name": "Mains_Power",
                     "element": "cb_134",
-                    "unit": "W",
+                    "unit": "kW",
                     "value": "S1*L1+S2*L2+S3*L3",
                     "data_file": "egauge_11-Mains_Power"
                 },
@@ -8197,7 +8197,7 @@
                 {
                     "name": "Mains_Power",
                     "element": "cb_136",
-                    "unit": "W",
+                    "unit": "kW",
                     "value": "S1*L1+S2*L2+S3*L3",
                     "data_file": "egauge_12-Mains_Power"
                 },
@@ -8260,7 +8260,7 @@
                 {
                     "name": "Mains_Power",
                     "element": "cb_140",
-                    "unit": "W",
+                    "unit": "kW",
                     "value": "S1*L1+S2*L2+S3*L3",
                     "data_file": "egauge_13-Mains_Power"
                 },
@@ -8323,7 +8323,7 @@
                 {
                     "name": "Mains_Power",
                     "element": "cb_141",
-                    "unit": "W",
+                    "unit": "kW",
                     "value": "S1*L1+S2*L2+S3*L3",
                     "data_file": "egauge_14-Mains_Power"
                 },
@@ -8384,7 +8384,7 @@
                 {
                     "name": "Mains_Power",
                     "element": "line_387",
-                    "unit": "W",
+                    "unit": "kW",
                     "value": "S1*L1+S2*L2+S3*L3",
                     "data_file": "egauge_15-Mains_Power"
                 },
@@ -8441,28 +8441,28 @@
                 {
                     "name": "Mains_Power",
                     "element": "line_402",
-                    "unit": "W",
+                    "unit": "kW",
                     "data_file": "egauge_16-Mains_Power",
                     "value": "S1*L1+S2*L2+S3*L3"
                 },
                 {
                     "name": "PF_Power",
                     "element": "line_427",
-                    "unit": "W",
+                    "unit": "kW",
                     "data_file": "egauge_16-PF_Power",
                     "value": "S4*L1+S5*L2+S6*L3"
                 },
                 {
                     "name": "SouthPV_Power",
                     "element": "line_403",
-                    "unit": "W",
+                    "unit": "kW",
                     "data_file": "egauge_16-SouthPV_Power",
                     "value": "S7*L1+S8*L2+S9*L3"
                 },
                 {
                     "name": "NorthPV_Power",
                     "element": "line_428",
-                    "unit": "W",
+                    "unit": "kW",
                     "data_file": "egauge_16-NorthPV_Power",
                     "value": "S10*L1+S11*L2+S12*L3"
                 },
@@ -8730,7 +8730,7 @@
                 {
                     "name": "Mains_Power",
                     "element": "line_379",
-                    "unit": "W",
+                    "unit": "kW",
                     "value": "S1*L1+S2*L2+S3*L3",
                     "data_file": "egauge_19-Mains_Power"
                 },
@@ -8791,7 +8791,7 @@
                 {
                     "name": "Mains_Power",
                     "element": "line_383",
-                    "unit": "W",
+                    "unit": "kW",
                     "value": "S2*L1+S1*L2+S3*L3",
                     "data_file": "egauge_20-Mains_Power"
                 },
@@ -8848,7 +8848,7 @@
                 {
                     "name": "Mains_Power",
                     "element": "line_381",
-                    "unit": "W",
+                    "unit": "kW",
                     "data_file": "egauge_21-Mains_Power",
                     "value": "S1*L1+S2*L2+S3*L3"
                 },
@@ -8909,42 +8909,42 @@
                 {
                     "name": "Mains_Power",
                     "element": "line_429",
-                    "unit": "W",
+                    "unit": "kW",
                     "data_file": "egauge_22-Mains_Power",
                     "value": "S1*L1+S2*L2+S3*L3"
                 },
                 {
                     "name": "es1_Power",
                     "element": "inv_6",
-                    "unit": "W",
+                    "unit": "kW",
                     "data_file": "egauge_22-es1_Power",
                     "value": "S4*L1+S5*L2+S6*L3"
                 },
                 {
                     "name": "es2_Power",
                     "element": "inv_7",
-                    "unit": "W",
+                    "unit": "kW",
                     "data_file": "egauge_22-es2_Power",
                     "value": "S7*L1+S8*L2+S9*L3"
                 },
                 {
                     "name": "es3_Power",
                     "element": "inv_8",
-                    "unit": "W",
+                    "unit": "kW",
                     "data_file": "egauge_22-es3_Power",
                     "value": "S10*L1+S11*L2+S12*L3"
                 },
                 {
                     "name": "es4_Power",
                     "element": "inv_9",
-                    "unit": "W",
+                    "unit": "kW",
                     "data_file": "egauge_22-es4_Power",
                     "value": "S13*L1+S14*L2+S15*L3"
                 },
                 {
                     "name": "es5_Power",
                     "element": "inv_10",
-                    "unit": "W",
+                    "unit": "kW",
                     "data_file": "egauge_22-es5_Power",
                     "value": "S16*L1+S17*L2+S18*L3"
                 },
@@ -9128,42 +9128,42 @@
                 {
                     "name": "Mains_Power",
                     "element": "line_430",
-                    "unit": "W",
+                    "unit": "kW",
                     "data_file": "egauge_23-Mains_Power",
                     "value": "S1*L1+S2*L2+S3*L3"
                 },
                 {
                     "name": "mi51_Power",
                     "element": "inv_11",
-                    "unit": "W",
+                    "unit": "kW",
                     "data_file": "egauge_23-mi51_Power",
                     "value": "S4*L1+S5*L2+S6*L3"
                 },
                 {
                     "name": "mi52_Power",
                     "element": "inv_12",
-                    "unit": "W",
+                    "unit": "kW",
                     "data_file": "egauge_23-mi52_Power",
                     "value": "S7*L1+S8*L2+S9*L3"
                 },
                 {
                     "name": "mi53_Power",
                     "element": "inv_13",
-                    "unit": "W",
+                    "unit": "kW",
                     "data_file": "egauge_23-mi53_Power",
                     "value": "S10*L1+S11*L2+S12*L3"
                 },
                 {
                     "name": "mi54_Power",
                     "element": "inv_14",
-                    "unit": "W",
+                    "unit": "kW",
                     "data_file": "egauge_23-mi54_Power",
                     "value": "S13*L1+S14*L2+S15*L3"
                 },
                 {
                     "name": "mi55_Power",
                     "element": "inv_15",
-                    "unit": "W",
+                    "unit": "kW",
                     "data_file": "egauge_23-mi55_Power",
                     "value": "S16*L1+S17*L2+S18*L3"
                 },
@@ -9347,35 +9347,35 @@
                 {
                     "name": "Mains_Power",
                     "element": "line_431",
-                    "unit": "W",
+                    "unit": "kW",
                     "data_file": "egauge_24-Mains_Power",
                     "value": "S1*L1+S2*L2+S3*L3"
                 },
                 {
                     "name": "es1_Power",
                     "element": "inv_2",
-                    "unit": "W",
+                    "unit": "kW",
                     "data_file": "egauge_24-es1_Power",
                     "value": "S4*L1+S5*L2+S6*L3"
                 },
                 {
                     "name": "es2_Power",
                     "element": "inv_3",
-                    "unit": "W",
+                    "unit": "kW",
                     "data_file": "egauge_24-es2_Power",
                     "value": "S7*L1+S8*L2+S9*L3"
                 },
                 {
                     "name": "es3_Power",
                     "element": "inv_4",
-                    "unit": "W",
+                    "unit": "kW",
                     "data_file": "egauge_24-es3_Power",
                     "value": "S10*L1+S11*L2+S12*L3"
                 },
                 {
                     "name": "es4_Power",
                     "element": "inv_5",
-                    "unit": "W",
+                    "unit": "kW",
                     "data_file": "egauge_24-es4_Power",
                     "value": "S13*L1+S14*L2+S15*L3"
                 },
