@@ -166,6 +166,22 @@ BibTex:
 ```
 ``` -->
 
+## License
+- **Data** — the measurement data and network/parameter files (the sample in
+  [`sample_dataset`](sample_dataset) and the full dataset at
+  [https://socal28bus.caltech.edu](https://socal28bus.caltech.edu)), plus the figures and
+  poster in [`assets`](assets), are licensed under
+  [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). See [LICENSE-DATA](LICENSE-DATA).
+  You may share and adapt the data for any purpose, including commercially, provided you
+  give attribution by citing the paper above.
+- **Code** — all source code in this repository (including
+  [`dataset_api_client.py`](dataset_api_client.py), [`utils`](utils),
+  [`code_examples`](code_examples), and [`dataset_api_app`](dataset_api_app)) is licensed
+  under the [BSD 3-Clause License](LICENSE).
+
+Access to the full dataset requires registration (see [Full dataset](#full-dataset)); once
+obtained, the data may be reused under the terms of CC BY 4.0.
+
 ## Contacts
 We welcome your comments and suggestions via [GitHub Issues](https://github.com/caltech-netlab/digital-twin-dataset/issues).
 

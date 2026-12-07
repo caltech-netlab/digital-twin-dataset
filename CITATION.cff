@@ -1,0 +1,41 @@
+cff-version: 1.2.0
+message: "If you use this dataset or code, please cite the paper below."
+type: dataset
+title: "A Digital Twin of an Electrical Distribution Grid: SoCal 28-Bus Dataset"
+authors:
+  - family-names: Xie
+    given-names: Yiheng
+  - family-names: Werner
+    given-names: Lucien
+  - family-names: Chen
+    given-names: Kaibo
+  - family-names: Le
+    given-names: Thuy-Linh
+  - family-names: Ortega
+    given-names: Christine
+  - family-names: Low
+    given-names: Steven
+license:
+  - CC-BY-4.0
+  - BSD-3-Clause
+url: "https://socal28bus.caltech.edu"
+repository-code: "https://github.com/caltech-netlab/digital-twin-dataset"
+preferred-citation:
+  type: generic
+  title: "A Digital Twin of an Electrical Distribution Grid: SoCal 28-Bus Dataset"
+  authors:
+    - family-names: Xie
+      given-names: Yiheng
+    - family-names: Werner
+      given-names: Lucien
+    - family-names: Chen
+      given-names: Kaibo
+    - family-names: Le
+      given-names: Thuy-Linh
+    - family-names: Ortega
+      given-names: Christine
+    - family-names: Low
+      given-names: Steven
+  year: 2025
+  doi: "10.48550/arXiv.2504.06588"
+  url: "https://arxiv.org/abs/2504.06588"
